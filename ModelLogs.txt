@@ -1,0 +1,556 @@
+Invoke-Expression: Missing argument in parameter list.
+PS C:\Users\Ayush\Downloads\Cyber> python cybersecurity.py       
+Train shape: (125973, 42)
+Test shape:  (22544, 42)
+Train shape: (125973, 41)
+Test shape:  (22544, 41)
+Before SMOTE: [58630 67343]
+After SMOTE: [67343 67343]
+
+Training and tuning RandomForest...
+Fitting 3 folds for each of 8 candidates, totalling 24 fits
+[CV] END .max_depth=30, min_samples_leaf=2, n_estimators=200; total time=  45.3s
+[CV] END .max_depth=30, min_samples_leaf=2, n_estimators=200; total time=  45.3s
+[CV] END .max_depth=30, min_samples_leaf=1, n_estimators=200; total time=  45.6s
+[CV] END .max_depth=30, min_samples_leaf=1, n_estimators=200; total time=  46.0s
+[CV] END .max_depth=30, min_samples_leaf=2, n_estimators=200; total time=  46.3s
+[CV] END .max_depth=30, min_samples_leaf=1, n_estimators=200; total time=  47.6s
+[CV] END .max_depth=30, min_samples_leaf=2, n_estimators=300; total time= 1.1min
+[CV] END .max_depth=30, min_samples_leaf=1, n_estimators=300; total time= 1.1min
+[CV] END .max_depth=30, min_samples_leaf=2, n_estimators=300; total time= 1.1min
+[CV] END .max_depth=30, min_samples_leaf=1, n_estimators=300; total time= 1.1min
+[CV] END .max_depth=30, min_samples_leaf=2, n_estimators=300; total time= 1.1min
+[CV] END .max_depth=30, min_samples_leaf=1, n_estimators=300; total time= 1.1min
+[CV] END .max_depth=40, min_samples_leaf=1, n_estimators=200; total time=  35.0s
+[CV] END .max_depth=40, min_samples_leaf=1, n_estimators=200; total time=  38.7s
+[CV] END .max_depth=40, min_samples_leaf=1, n_estimators=200; total time=  39.3s
+[CV] END .max_depth=40, min_samples_leaf=2, n_estimators=200; total time=  32.8s
+[CV] END .max_depth=40, min_samples_leaf=2, n_estimators=200; total time=  32.6s
+[CV] END .max_depth=40, min_samples_leaf=2, n_estimators=200; total time=  32.7s
+[CV] END .max_depth=40, min_samples_leaf=1, n_estimators=300; total time=  52.8s
+[CV] END .max_depth=40, min_samples_leaf=1, n_estimators=300; total time=  51.7s
+[CV] END .max_depth=40, min_samples_leaf=1, n_estimators=300; total time=  53.4s
+[CV] END .max_depth=40, min_samples_leaf=2, n_estimators=300; total time=  40.7s
+[CV] END .max_depth=40, min_samples_leaf=2, n_estimators=300; total time=  40.4s
+[CV] END .max_depth=40, min_samples_leaf=2, n_estimators=300; total time=  41.0s
+Best parameters for RandomForest: {'max_depth': 30, 'min_samples_leaf': 1, 'n_estimators': 300}
+RandomForest Accuracy: 0.7797
+              precision    recall  f1-score   support
+
+           0     0.9672    0.6345    0.7663     12833
+           1     0.6679    0.9716    0.7916      9711
+
+    accuracy                         0.7797     22544
+   macro avg     0.8176    0.8030    0.7789     22544
+weighted avg     0.8383    0.7797    0.7772     22544
+
+Confusion Matrix:
+ [[8142 4691]
+ [ 276 9435]]
+
+Training and tuning XGBoost...
+Fitting 3 folds for each of 8 candidates, totalling 24 fits
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:19] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:19] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:19] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:20] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END .learning_rate=0.05, max_depth=10, n_estimators=200; total time=   6.7s
+[CV] END .learning_rate=0.05, max_depth=15, n_estimators=200; total time=   7.2s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:25] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:26] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END .learning_rate=0.05, max_depth=10, n_estimators=300; total time=   8.9s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:28] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END ..learning_rate=0.1, max_depth=10, n_estimators=200; total time=   5.5s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:31] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END ..learning_rate=0.1, max_depth=10, n_estimators=200; total time=   5.5s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:32] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END ..learning_rate=0.1, max_depth=10, n_estimators=200; total time=   5.7s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:33] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END .learning_rate=0.05, max_depth=10, n_estimators=200; total time=  15.3s
+[CV] END .learning_rate=0.05, max_depth=15, n_estimators=200; total time=  15.8s
+[CV] END .learning_rate=0.05, max_depth=10, n_estimators=200; total time=  16.0s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:34] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:35] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:35] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END .learning_rate=0.05, max_depth=15, n_estimators=200; total time=  17.5s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:37] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END ..learning_rate=0.1, max_depth=10, n_estimators=300; total time=   7.6s
+[CV] END .learning_rate=0.05, max_depth=10, n_estimators=300; total time=  20.6s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:39] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END .learning_rate=0.05, max_depth=10, n_estimators=300; total time=  20.6s
+[CV] END ..learning_rate=0.1, max_depth=10, n_estimators=300; total time=   7.9s
+[CV] END .learning_rate=0.05, max_depth=15, n_estimators=300; total time=  20.9s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:39] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[CV] END .learning_rate=0.05, max_depth=15, n_estimators=300; total time=  21.3s
+[CV] END .learning_rate=0.05, max_depth=15, n_estimators=300; total time=  21.4s
+[CV] END ..learning_rate=0.1, max_depth=10, n_estimators=300; total time=   7.8s
+[CV] END ..learning_rate=0.1, max_depth=15, n_estimators=200; total time=   8.7s
+[CV] END ..learning_rate=0.1, max_depth=15, n_estimators=200; total time=   8.4s
+[CV] END ..learning_rate=0.1, max_depth=15, n_estimators=200; total time=   8.3s
+[CV] END ..learning_rate=0.1, max_depth=15, n_estimators=300; total time=   9.1s
+[CV] END ..learning_rate=0.1, max_depth=15, n_estimators=300; total time=   6.7s
+[CV] END ..learning_rate=0.1, max_depth=15, n_estimators=300; total time=   8.6s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:31:48] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+Best parameters for XGBoost: {'learning_rate': 0.1, 'max_depth': 15, 'n_estimators': 300}
+XGBoost Accuracy: 0.8016
+              precision    recall  f1-score   support
+
+           0     0.9682    0.6736    0.7944     12833
+           1     0.6923    0.9708    0.8082      9711
+
+    accuracy                         0.8016     22544
+   macro avg     0.8303    0.8222    0.8013     22544
+weighted avg     0.8494    0.8016    0.8004     22544
+
+Confusion Matrix:
+ [[8644 4189]
+ [ 284 9427]]
+
+Training and tuning LightGBM...
+Fitting 3 folds for each of 8 candidates, totalling 24 fits
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.583462 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.556670 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.201570 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.176390 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.193075 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.543790 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.[LightGBM] [Info] Total Bins 3889
+
+
+[LightGBM] [Info] Total Bins 3886
+
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.159699 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.121722 seconds.
+You can set `force_col_wise=true` to remove the overhead.[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Total Bins 3904
+
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.121213 seconds.
+You can set `force_col_wise=true` to remove the overhead.[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.072090 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] Start training from score -0.000022
+
+[LightGBM] [Info] Start training from score 0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] Start training from score -0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.076277 seconds.
+You can set `force_col_wise=true` to remove the overhead.[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Start training from score -0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] Start training from score 0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Start training from score -0.000022
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] Start training from score 0.000022
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.025035 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] Start training from score 0.000022
+[CV] END .learning_rate=0.05, max_depth=20, n_estimators=200; total time=  13.4s
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.019473 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[CV] END .learning_rate=0.05, max_depth=20, n_estimators=200; total time=  14.4s
+[CV] END .learning_rate=0.05, max_depth=30, n_estimators=200; total time=  14.6s
+[CV] END .learning_rate=0.05, max_depth=30, n_estimators=200; total time=  14.9s
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.064321 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.019523 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] Start training from score -0.000022
+[LightGBM] [Info] Start training from score 0.000022
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.025035 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[CV] END .learning_rate=0.05, max_depth=30, n_estimators=200; total time=  18.3s
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[CV] END .learning_rate=0.05, max_depth=20, n_estimators=200; total time=  18.8s
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.026832 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] Start training from score -0.000022
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.014511 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] Start training from score 0.000022
+[CV] END .learning_rate=0.05, max_depth=20, n_estimators=300; total time=  20.1s
+[CV] END .learning_rate=0.05, max_depth=30, n_estimators=300; total time=  20.1s
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.024662 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.014295 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] Start training from score -0.000022
+[CV] END .learning_rate=0.05, max_depth=30, n_estimators=300; total time=  22.0s
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[CV] END .learning_rate=0.05, max_depth=30, n_estimators=300; total time=  22.5s
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.030844 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] Start training from score 0.000022
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44895
+[CV] END .learning_rate=0.05, max_depth=20, n_estimators=300; total time=  22.9s
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.036786 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3904
+[LightGBM] [Info] Number of data points in the train set: 89790, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[LightGBM] [Info] Number of positive: 44895, number of negative: 44896
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.012144 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 3886
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 38
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.499994 -> initscore=-0.000022
+[LightGBM] [Info] Start training from score -0.000022
+[CV] END ..learning_rate=0.1, max_depth=20, n_estimators=200; total time=  13.2s
+[LightGBM] [Info] Number of positive: 44896, number of negative: 44895
+[CV] END .learning_rate=0.05, max_depth=20, n_estimators=300; total time=  27.2s
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.037502 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 3889
+[LightGBM] [Info] Number of data points in the train set: 89791, number of used features: 37
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500006 -> initscore=0.000022
+[LightGBM] [Info] Start training from score 0.000022
+[CV] END ..learning_rate=0.1, max_depth=20, n_estimators=200; total time=  14.0s
+[CV] END ..learning_rate=0.1, max_depth=20, n_estimators=200; total time=  14.0s
+[CV] END ..learning_rate=0.1, max_depth=30, n_estimators=200; total time=  11.0s
+[CV] END ..learning_rate=0.1, max_depth=30, n_estimators=200; total time=  11.1s
+[CV] END ..learning_rate=0.1, max_depth=30, n_estimators=200; total time=  10.8s
+[CV] END ..learning_rate=0.1, max_depth=20, n_estimators=300; total time=  18.3s
+[CV] END ..learning_rate=0.1, max_depth=20, n_estimators=300; total time=  16.1s
+[CV] END ..learning_rate=0.1, max_depth=20, n_estimators=300; total time=  16.2s
+[CV] END ..learning_rate=0.1, max_depth=30, n_estimators=300; total time=  12.9s
+[CV] END ..learning_rate=0.1, max_depth=30, n_estimators=300; total time=  14.1s
+[CV] END ..learning_rate=0.1, max_depth=30, n_estimators=300; total time=  10.3s
+[LightGBM] [Info] Number of positive: 67343, number of negative: 67343
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.008578 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 4054
+[LightGBM] [Info] Number of data points in the train set: 134686, number of used features: 38
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+Best parameters for LightGBM: {'learning_rate': 0.1, 'max_depth': 30, 'n_estimators': 300}
+LightGBM Accuracy: 0.7949
+              precision    recall  f1-score   support
+
+           0     0.9667    0.6626    0.7863     12833
+           1     0.6850    0.9698    0.8029      9711
+
+    accuracy                         0.7949     22544
+   macro avg     0.8259    0.8162    0.7946     22544
+weighted avg     0.8454    0.7949    0.7934     22544
+
+Confusion Matrix:
+ [[8503 4330]
+ [ 293 9418]]
+
+Training and tuning CatBoost...
+Fitting 3 folds for each of 8 candidates, totalling 24 fits
+[CV] END ........depth=10, iterations=200, learning_rate=0.1; total time= 1.1min
+[CV] END ........depth=10, iterations=200, learning_rate=0.1; total time= 1.1min
+[CV] END ........depth=10, iterations=300, learning_rate=0.1; total time= 1.6min
+[CV] END ........depth=10, iterations=200, learning_rate=0.1; total time= 2.7min
+[CV] END .......depth=10, iterations=200, learning_rate=0.05; total time= 2.7min
+[CV] END .......depth=10, iterations=200, learning_rate=0.05; total time= 2.8min
+[CV] END .......depth=10, iterations=200, learning_rate=0.05; total time= 2.8min
+[CV] END .......depth=12, iterations=200, learning_rate=0.05; total time= 2.8min
+[CV] END .......depth=12, iterations=200, learning_rate=0.05; total time= 3.0min
+[CV] END ........depth=10, iterations=300, learning_rate=0.1; total time= 4.1min
+[CV] END ........depth=10, iterations=300, learning_rate=0.1; total time= 4.2min
+[CV] END .......depth=10, iterations=300, learning_rate=0.05; total time= 4.3min
+[CV] END .......depth=10, iterations=300, learning_rate=0.05; total time= 4.4min
+[CV] END .......depth=10, iterations=300, learning_rate=0.05; total time= 4.4min
+[CV] END .......depth=12, iterations=200, learning_rate=0.05; total time= 3.0min
+[CV] END ........depth=12, iterations=200, learning_rate=0.1; total time= 5.4min
+[CV] END ........depth=12, iterations=200, learning_rate=0.1; total time= 5.5min
+[CV] END ........depth=12, iterations=200, learning_rate=0.1; total time= 5.4min
+[CV] END .......depth=12, iterations=300, learning_rate=0.05; total time= 4.3min
+[CV] END .......depth=12, iterations=300, learning_rate=0.05; total time= 4.3min
+[CV] END .......depth=12, iterations=300, learning_rate=0.05; total time= 6.5min
+[CV] END ........depth=12, iterations=300, learning_rate=0.1; total time= 5.5min
+[CV] END ........depth=12, iterations=300, learning_rate=0.1; total time= 5.3min
+[CV] END ........depth=12, iterations=300, learning_rate=0.1; total time= 5.4min
+Best parameters for CatBoost: {'depth': 10, 'iterations': 300, 'learning_rate': 0.05}
+CatBoost Accuracy: 0.8038
+              precision    recall  f1-score   support
+
+           0     0.9681    0.6777    0.7973     12833
+           1     0.6950    0.9704    0.8099      9711
+
+    accuracy                         0.8038     22544
+   macro avg     0.8315    0.8241    0.8036     22544
+weighted avg     0.8504    0.8038    0.8027     22544
+
+Confusion Matrix:
+ [[8697 4136]
+ [ 287 9424]]
+
+Training and tuning DecisionTree...
+Fitting 3 folds for each of 4 candidates, totalling 12 fits
+[CV] END ...................max_depth=20, min_samples_leaf=2; total time=   0.8s
+[CV] END ...................max_depth=20, min_samples_leaf=2; total time=   0.8s
+[CV] END ...................max_depth=30, min_samples_leaf=1; total time=   1.5s
+[CV] END ...................max_depth=30, min_samples_leaf=1; total time=   1.5s
+[CV] END ...................max_depth=30, min_samples_leaf=1; total time=   1.6s
+[CV] END ...................max_depth=20, min_samples_leaf=1; total time=   1.6s
+[CV] END ...................max_depth=20, min_samples_leaf=1; total time=   1.5s
+[CV] END ...................max_depth=20, min_samples_leaf=1; total time=   1.6s
+[CV] END ...................max_depth=20, min_samples_leaf=2; total time=   1.7s
+[CV] END ...................max_depth=30, min_samples_leaf=2; total time=   0.7s
+[CV] END ...................max_depth=30, min_samples_leaf=2; total time=   0.7s
+[CV] END ...................max_depth=30, min_samples_leaf=2; total time=   0.8s
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\numpy\ma\core.py:2881: RuntimeWarning: invalid value encountered in cast
+  _data = np.array(data, dtype=dtype, copy=copy,
+Best parameters for DecisionTree: {'max_depth': 20, 'min_samples_leaf': 1}
+DecisionTree Accuracy: 0.7968
+              precision    recall  f1-score   support
+
+           0     0.9680    0.6649    0.7883     12833
+           1     0.6868    0.9710    0.8045      9711
+
+    accuracy                         0.7968     22544
+   macro avg     0.8274    0.8179    0.7964     22544
+weighted avg     0.8469    0.7968    0.7953     22544
+
+Confusion Matrix:
+ [[8533 4300]
+ [ 282 9429]]
+
+Training and tuning MLP...
+Fitting 3 folds for each of 4 candidates, totalling 12 fits
+[CV] END .......alpha=0.001, hidden_layer_sizes=(64, 32, 16); total time= 2.3min
+[CV] END ........alpha=0.01, hidden_layer_sizes=(64, 32, 16); total time= 2.4min
+[CV] END .......alpha=0.001, hidden_layer_sizes=(64, 32, 16); total time= 2.4min
+[CV] END ........alpha=0.01, hidden_layer_sizes=(64, 32, 16); total time= 4.0min
+[CV] END .......alpha=0.001, hidden_layer_sizes=(64, 32, 16); total time= 4.1min
+[CV] END ..........alpha=0.001, hidden_layer_sizes=(128, 64); total time= 4.5min
+[CV] END ..........alpha=0.001, hidden_layer_sizes=(128, 64); total time= 4.6min
+[CV] END ..........alpha=0.001, hidden_layer_sizes=(128, 64); total time= 4.8min
+[CV] END ........alpha=0.01, hidden_layer_sizes=(64, 32, 16); total time= 4.9min
+[CV] END ...........alpha=0.01, hidden_layer_sizes=(128, 64); total time= 5.2min
+[CV] END ...........alpha=0.01, hidden_layer_sizes=(128, 64); total time= 6.1min
+[CV] END ...........alpha=0.01, hidden_layer_sizes=(128, 64); total time= 7.1min
+Best parameters for MLP: {'alpha': 0.001, 'hidden_layer_sizes': (128, 64)}
+MLP Accuracy: 0.7789
+              precision    recall  f1-score   support
+
+           0     0.9702    0.6310    0.7647     12833
+           1     0.6665    0.9744    0.7915      9711
+
+    accuracy                         0.7789     22544
+   macro avg     0.8183    0.8027    0.7781     22544
+weighted avg     0.8394    0.7789    0.7762     22544
+
+Confusion Matrix:
+ [[8098 4735]
+ [ 249 9462]]
+
+Training Voting Ensemble...
+C:\Users\Ayush\AppData\Roaming\Python\Python312\site-packages\xgboost\training.py:183: UserWarning: [15:55:30] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:738:
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+[LightGBM] [Info] Number of positive: 67343, number of negative: 67343
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.010214 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 4054
+[LightGBM] [Info] Number of data points in the train set: 134686, number of used features: 38
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+Voting Ensemble Accuracy: 0.7964
+              precision    recall  f1-score   support
+
+           0     0.9677    0.6646    0.7880     12833
+           1     0.6865    0.9707    0.8042      9711
+
+    accuracy                         0.7964     22544
+   macro avg     0.8271    0.8176    0.7961     22544
+weighted avg     0.8466    0.7964    0.7950     22544
+
+Confusion Matrix:
+ [[8529 4304]
+ [ 285 9426]]
+
+Best model (CatBoost) saved to best_model.pkl with accuracy: 0.8038
+Preprocessing components saved to preprocessing_components.pkl
+
+=== Final Results ===
+RandomForest: 0.7797
+XGBoost: 0.8016
+LightGBM: 0.7949
+CatBoost: 0.8038
+DecisionTree: 0.7968
+MLP: 0.7789
+VotingEnsemble: 0.7964

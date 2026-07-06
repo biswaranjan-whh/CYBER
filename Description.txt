@@ -1,0 +1,103 @@
+1. Dataset Features and Parameters
+Features (Columns) in the Dataset
+Your dataset columns (features) are:
+
+duration: Length (in seconds) of the connection
+protocol_type: Type of protocol (e.g., tcp, udp, icmp)
+service: Network service on the destination (e.g., http, telnet)
+flag: Status flag of the connection
+src_bytes: Bytes sent from source to destination
+dst_bytes: Bytes sent from destination to source
+land: 1 if connection is from/to the same host/port; 0 otherwise
+wrong_fragment: Number of wrong fragments
+urgent: Number of urgent packets
+hot: Number of "hot" indicators
+num_failed_logins: Number of failed login attempts
+logged_in: 1 if successfully logged in; 0 otherwise
+num_compromised: Number of compromised conditions
+root_shell: 1 if root shell is obtained; 0 otherwise
+su_attempted: 1 if "su root" command attempted; 0 otherwise
+num_root: Number of root accesses
+num_file_creations: Number of file creation operations
+num_shells: Number of shell prompts
+num_access_files: Number of operations on access control files
+num_outbound_cmds: Number of outbound commands in an ftp session
+is_host_login: 1 if the login belongs to the host list; 0 otherwise
+is_guest_login: 1 if the login is a guest login; 0 otherwise
+count: Number of connections to the same host as the current connection in the past two seconds
+srv_count: Number of connections to the same service as the current connection in the past two seconds
+serror_rate: % of connections that have "SYN" errors
+srv_serror_rate: % of connections that have "SYN" errors to the same service
+rerror_rate: % of connections that have "REJ" errors
+srv_rerror_rate: % of connections that have "REJ" errors to the same service
+same_srv_rate: % of connections to the same service
+diff_srv_rate: % of connections to different services
+srv_diff_host_rate: % of connections to different hosts
+dst_host_count: Number of connections having the same destination host IP address
+dst_host_srv_count: Number of connections having the same port number
+dst_host_same_srv_rate: % of connections to the same service among destination hosts
+dst_host_diff_srv_rate: % of connections to different services among destination hosts
+dst_host_same_src_port_rate: % of connections to the same source port
+dst_host_srv_diff_host_rate: % of connections to different hosts among destination hosts
+dst_host_serror_rate: % of connections that have "SYN" errors among destination hosts
+dst_host_srv_serror_rate: % of connections that have "SYN" errors among destination hosts to the same service
+dst_host_rerror_rate: % of connections that have "REJ" errors among destination hosts
+dst_host_srv_rerror_rate: % of connections that have "REJ" errors among destination hosts to the same service
+class: Target label (normal or attack type)
+2. ModelLogs.txt: Model Accuracies
+Your ModelLogs.txt shows the accuracy and classification report for each model:
+
+Model	Accuracy
+RandomForest	0.7797
+XGBoost	0.8016
+LightGBM	0.7949
+CatBoost	0.8038
+DecisionTree	0.7968
+MLP	0.7789
+VotingEnsemble	0.7964
+CatBoost performed best with 0.8038 accuracy.
+Each model’s precision, recall, f1-score, and confusion matrix are also shown for both classes (0 and 1).
+The VotingEnsemble combines all models using soft voting.
+3. cybersecurity.py: Model Configuration and Settings
+Preprocessing
+Label Encoding: For categorical columns (protocol_type, service, flag)
+Imputation: Missing numeric values filled with mean
+Standardization: Numeric features scaled using StandardScaler
+SMOTE: Used to balance classes in the training set
+Model Definitions & Hyperparameters
+RandomForestClassifier
+n_estimators: [200, 300]
+max_depth: [30, 40]
+min_samples_leaf: [1, 2]
+XGBClassifier
+n_estimators: [200, 300]
+max_depth: [10, 15]
+learning_rate: [0.05, 0.1]
+tree_method: 'gpu_hist' if GPU available
+LightGBM
+n_estimators: [200, 300]
+max_depth: [20, 30]
+learning_rate: [0.05, 0.1]
+device: 'gpu' if available
+CatBoostClassifier
+iterations: [200, 300]
+depth: [10, 12]
+learning_rate: [0.05, 0.1]
+task_type: 'GPU' if available
+DecisionTreeClassifier
+max_depth: [20, 30]
+min_samples_leaf: [1, 2]
+MLPClassifier
+hidden_layer_sizes: [(128, 64), (64, 32, 16)]
+alpha: [0.001, 0.01]
+Training & Evaluation
+GridSearchCV: Used for hyperparameter tuning (3-fold stratified cross-validation)
+VotingClassifier: Combines all best models using soft voting
+Best Model: Saved as best_model.pkl
+Preprocessing Components: Saved as preprocessing_components.pkl
+Plots: Bar chart and histogram of model accuracies are saved as images
+4. Summary
+Features: 41 input features + 1 target label (class)
+Preprocessing: Label encoding, imputation, scaling, SMOTE
+Models: 6 individual models + 1 ensemble, all tuned with grid search
+Best Accuracy: CatBoost (0.8038)
